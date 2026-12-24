@@ -14,7 +14,7 @@ spec:
         app: guestbook-ui
     spec:
       containers:
-        - image: gcr.io/google-samples/gb-frontend:v5
+        - image: docker/welcome-to-docker
           name: guestbook-ui
           ports:
             - containerPort: 80
